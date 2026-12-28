@@ -7,7 +7,7 @@ Square = lambda No : No * No
 # //  Function Name   :   lambda
 # //  Input           :   Integer
 # //  Output          :   Integer 
-# //  Description     :   accept number from user and print its square
+# //  Description     :   Accept number from user and print its square
 # //  Date            :   27/12/2026
 # //  Author          :   Sakshi Avinash Sonavane
 # //
