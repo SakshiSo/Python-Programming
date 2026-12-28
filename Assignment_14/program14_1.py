@@ -7,7 +7,7 @@ Square = lambda No : No * No
 # //  Function Name   :   lambda
 # //  Input           :   Integer
 # //  Output          :   Integer 
-# //  Description     :   Print Reverse series of user entered number
+# //  Description     :   accept number from user and print its square
 # //  Date            :   27/12/2026
 # //  Author          :   Sakshi Avinash Sonavane
 # //

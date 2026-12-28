@@ -7,7 +7,7 @@ Even = lambda A : A % 2 == 0
 # //  Function Name   :   lambda
 # //  Input           :   Integer
 # //  Output          :   Integer 
-# //  Description     :   Print Reverse series of user entered number
+# //  Description     :   Accept one number from user and print true is even and false if odd
 # //  Date            :   27/12/2026
 # //  Author          :   Sakshi Avinash Sonavane
 # //

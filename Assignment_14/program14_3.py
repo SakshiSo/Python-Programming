@@ -7,7 +7,7 @@ Maximum = lambda A,B : A if A > B else B
 # //  Function Name   :   lambda
 # //  Input           :   Integer
 # //  Output          :   Integer 
-# //  Description     :   Print Reverse series of user entered number
+# //  Description     :   Accept two numbers from user and print the maximum number
 # //  Date            :   27/12/2026
 # //  Author          :   Sakshi Avinash Sonavane
 # //

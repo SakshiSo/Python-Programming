@@ -7,7 +7,7 @@ Cube = lambda No : No ** 3
 # //  Function Name   :   lambda
 # //  Input           :   Integer
 # //  Output          :   Integer 
-# //  Description     :   Print Reverse series of user entered number
+# //  Description     :   Accept number from user and print its cube
 # //  Date            :   27/12/2026
 # //  Author          :   Sakshi Avinash Sonavane
 # //
